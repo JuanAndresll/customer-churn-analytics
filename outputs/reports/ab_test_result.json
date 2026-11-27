@@ -1,0 +1,22 @@
+{
+  "poblacion_objetivo": 2113,
+  "umbral_riesgo": 0.6467,
+  "n_control": 1056,
+  "n_tratamiento": 1057,
+  "churn_control": 0.59,
+  "churn_tratamiento": 0.5137,
+  "diferencia_absoluta": -0.0762,
+  "reduccion_relativa": 0.1292,
+  "ic95_diferencia": [
+    -0.1185,
+    -0.034
+  ],
+  "z": -3.524,
+  "p_valor_ztest": 0.0004255400609424119,
+  "p_valor_chi2": 0.0005014674780117862,
+  "significativo": true,
+  "n_requerido_por_grupo": 496,
+  "potencia_alcanzada": 0.9415,
+  "aa_tasa_falsos_positivos": 0.053,
+  "clientes_salvados_por_cada_100_tratados": 7.6
+}

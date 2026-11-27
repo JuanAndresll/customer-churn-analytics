@@ -1,0 +1,4 @@
+segment,clientes,churn_rate,tenure_media,cargo_mensual,n_servicios,contrato_meses,pct_clientes
+0,3064,0.451,15.927,73.298,4.106,2.141,0.435
+1,2066,0.133,59.317,89.798,6.673,15.667,0.293
+2,1913,0.11,29.61,24.049,1.482,12.181,0.272

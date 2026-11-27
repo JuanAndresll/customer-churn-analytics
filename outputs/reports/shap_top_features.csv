@@ -1,0 +1,11 @@
+,mean_abs_shap
+contract_months,0.6779
+tenure,0.4267
+MonthlyCharges,0.27
+OnlineSecurity_No,0.2503
+TotalCharges,0.2141
+InternetService_Fiber optic,0.1958
+TechSupport_No,0.1873
+PaymentMethod_Electronic check,0.165
+Contract_Month-to-month,0.1522
+MultipleLines_No,0.1304
