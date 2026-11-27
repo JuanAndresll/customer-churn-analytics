@@ -6,8 +6,7 @@ Random Forest, XGBoost + SHAP) y **diseño y análisis de un A/B test** de una c
 
 ## Datos
 Dataset público *Telco Customer Churn* (muestra de IBM, repositorio Apache-2.0), descargado por
-HTTP desde `raw.githubusercontent.com` y cacheado en `data/raw/`. No hay scraping de sitios que
-lo prohíban ni datos personales reales.
+HTTP desde `raw.githubusercontent.com` y cacheado en `data/raw/`.
 Si no tienes internet, descarga el CSV manualmente a `data/raw/telco_churn.csv`.
 
 ## Ejecución
